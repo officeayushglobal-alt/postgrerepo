@@ -1,0 +1,6 @@
+CREATE OR REPLACE FUNCTION get_all_persons()
+RETURNS SETOF person AS $$
+BEGIN
+  RETURN QUERY SELECT * FROM person;
+END;
+$$ LANGUAGE plpgsql;

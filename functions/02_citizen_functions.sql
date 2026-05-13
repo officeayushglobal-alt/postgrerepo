@@ -1,0 +1,6 @@
+CREATE OR REPLACE FUNCTION get_citizen(c_id INT)
+RETURNS SETOF citizen AS $$
+BEGIN
+  RETURN QUERY SELECT * FROM citizen WHERE id = c_id;
+END;
+$$ LANGUAGE plpgsql;
